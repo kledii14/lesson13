@@ -1,0 +1,72 @@
+ul{
+    list-style-type:  square;
+    padding: 5px;
+    border: 2px solid gray;
+    border-left: 5px solid green;
+    font-size: 20px;
+    background:orangered;
+    /*list-style-image: url("../images/text.png") */
+}
+
+ul li {
+    padding: 8px 16px;
+    border-bottom: 2px solid gray;
+}
+
+
+ol{
+    list-style-type: lower-roman;
+    padding: 15px;
+    background: purple;
+}
+
+
+ol li {
+   background:blue;
+   padding: 10px;
+   margin-left: 30px;
+}
+
+/*
+table {
+    border-collapse: collapse;
+}
+
+td, th{
+    border: 1px solid greenyellow;
+    padding: 15px;
+}
+
+tbody tr:nth-child(odd){
+    background-color: brown;
+}
+
+tbody tr:nth-child(even){
+    background-color:lightcoral;
+}
+
+/* over: scroll | hidden | visible | inherit */
+/*
+div{
+    overflow: scroll;
+    width: 200px;
+    height:200px;
+    background-color: blueviolet;
+} */
+
+ table {
+    border-collapse: collapse;
+    width: 100%;
+ }
+
+ th,td {
+    text-align: left;
+    width: 10px;
+ }
+
+ tr:nth-child(even) {
+    border-color:brown
+ }
+
+
+
